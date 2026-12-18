@@ -3,10 +3,10 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share")
+        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}usr/share")
 
         copyDirectory(  "#{workDirectoryPath}/Sources",
-                        "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/ble")
+                        "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/ble")
     end
 
     def showInformations
