@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://github.com/akinomyoga/ble.sh
 DEPENDENCIES
-        @Shells-Main:Bash>=3.0.0
+    @Shells-Main:Bash>=3.0.0
