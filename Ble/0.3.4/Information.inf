@@ -10,3 +10,9 @@ WEBSITE
     https://github.com/akinomyoga/ble.sh
 DEPENDENCIES
     @Shells-Main:Bash>=3.0.0
+NOTICES
+    title: Bash setup
+    description: Add these lines to [path]~/.bashrc[/path]
+    code:
+        [[ $- == *i* ]] && source /usr/share/ble/ble.sh --attach=none
+        [[ ${BLE_VERSION-} ]] && ble-attach
