@@ -5,7 +5,7 @@ class Target < ISM::Software
 
         createDirectory(path: "#{stagedPath}usr/share")
 
-        copyDirectory(  path: "#{workPath}/Sources",
+        copyDirectory(  path: "#{workspacePath}/Sources",
                         targetPath: "#{stagedPath}usr/share/ble")
     end
 

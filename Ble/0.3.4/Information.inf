@@ -10,6 +10,8 @@ WEBSITE
     https://github.com/akinomyoga/ble.sh
 DEPENDENCIES
     @Shells-Main:Bash>=3.0.0
+BUILDDEPENDENCIES
+    @Shells-Main:Bash>=3.0.0
 NOTICES
     title: Bash setup
     description: Add these lines to [path]~/.bashrc[/path]
